@@ -1,0 +1,5 @@
+.vscode/
+.DS_Store
+/mekanful-frontend-main/node_modules/
+mekanbul-backend-main/node_modules/
+
